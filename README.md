@@ -1,90 +1,15 @@
-<!-- Typing Introduction -->
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=32&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B+I'm+Karan+Kishor+Kamble;Engineering+Student;Programmer;Welcome+to+my+GitHub+Profile!" />
-</h1>
+### Karan Kishor Kamble
+**Java backend developer.** Spring Boot, JWT, MySQL, PostgreSQL. B.Tech IT, 2026.
 
-<h3 align="center"><strong>Engineering Student • Programmer</strong></h3>
+I build the parts of an app that people trust: login, permissions, validation,
+and a database that does not lie. I focus on authentication and data integrity,
+because that is where products break quietly.
 
-<!-- Visitor Counter -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=GEEKKARAN6713&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-</p>
+**Live:** [AI CareerKit](https://ai-career-kit-ii87.vercel.app) — scores a resume and writes the fixes
+**Building now:** College Result and Document Portal — results and certificate requests for one department
+**Reach me:** [LinkedIn](https://www.linkedin.com/in/karan-kamble-a6830b1bb/) · karankamble6713@gmail.com
 
-<!-- Coding GIF -->
-<div align="center">
-  <img height="290" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="coding gif" />
-</div>
+#### Stack
+`Java 21` · `Spring Boot 3` · `Spring Security` · `JWT` · `MySQL` · `PostgreSQL` · `Prisma` · `Next.js` · `TypeScript`
 
----
-
-## 🎨 Languages and Tools
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="45"/>
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="45"/>
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45"/>
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="45"/>
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="45"/>
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="45"/>
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="45"/>
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="45"/>
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="45"/>
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="45"/>
-</div>
-
----
-
-## 📊 GitHub Stats
-<div align="center">
-
-  <img height="180em" 
-       src="https://github-readme-stats.vercel.app/api?username=GEEKKARAN6713&show_icons=true&theme=radical&hide_border=true" />
-
-  <img height="180em" 
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=GEEKKARAN6713&layout=compact&theme=radical&hide_border=true" />
-
-</div>
-
----
-
-## 🔥 GitHub Streak
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=GEEKKARAN6713&theme=radical&hide_border=true" />
-</div>
-
----
-
-## 🌐 Connect with Me
-<div align="center">
-  <a href="https://github.com/GEEKKARAN6713" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/karan-kamble-a6830b1bb/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:karankamble6713@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</div>
-
----
-
-## 🚀 About Me
-- 🎓 Engineering Student  
-- 💻 Passionate Programmer  
-- 🧠 Curious learner  
-- 🔥 Interested in Web Dev & Backend  
-- 🤝 Open to collaborations  
-- ⚡ Improving daily  
-
----
-
-<h2 align="center">⭐ Thanks for Visiting My Profile! ⭐</h2>
+**Portfolio:** https://GEEKKARAN6713.github.io/
