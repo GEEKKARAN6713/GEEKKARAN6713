@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+  <title id="t">Karan Kishor Kamble, Java backend developer</title>
+  <desc id="d">Banner with name, role, stack and year of graduation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfbf7"/>
+      <stop offset="1" stop-color="#f1f2ec"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#000000" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="300" fill="url(#bg)"/>
+  <rect width="1280" height="300" fill="url(#grid)"/>
+  <rect x="0" y="0" width="10" height="300" fill="#4d7c0f"/>
+  <rect x="80" y="86" width="56" height="5" fill="#4d7c0f"/>
+  <text x="80" y="168" fill="#14171a" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-1">Karan Kishor Kamble</text>
+  <text x="80" y="216" fill="#3f454d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26">Java backend developer · Spring Boot · JWT · MySQL</text>
+  <text x="80" y="262" fill="#3f6212" font-family="ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="19" letter-spacing="3">B.TECH IT 2026  /  KARAD, INDIA</text>
+</svg>
