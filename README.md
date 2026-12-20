@@ -23,8 +23,6 @@ I build the parts of an app that people trust: login, permissions, validation, a
 | **Enterprise Employee Management** | Employees, departments, leaves, tasks and audit logs with role-based access. | Java 21, Spring Boot 3, Spring Security, MySQL, Flyway | [Code](https://github.com/GEEKKARAN6713/Enterprise-Employee-Management-Platform) |
 | **College Result and Document Portal** | Results and document requests for one department. Building now. | Spring Boot 3, MySQL, Flyway, Thymeleaf | [Repo](https://github.com/GEEKKARAN6713/college-portal) |
 
-<img src="https://raw.githubusercontent.com/GEEKKARAN6713/Enterprise-Employee-Management-Platform/main/Screenshots/dashboard.png" alt="Screenshot of the Enterprise Employee Management admin dashboard." width="620">
-
 <details>
 <summary><b>Stack I use</b></summary>
 <br>
